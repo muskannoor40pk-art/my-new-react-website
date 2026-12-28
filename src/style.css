@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;background:#f5f5f5;color:#000}
+h1{font-size:22px;margin:0}h2{font-size:17px}
+button{font:inherit;background:#c8102e;color:#fff;border:1px solid #c8102e;border-radius:4px;padding:7px 14px;cursor:pointer}.ghost{background:#fff;color:#000;border-color:#bbb}
+input,select,textarea{font:inherit;padding:8px;border:1px solid #bbb;border-radius:4px;background:#fff;width:100%}
+label{display:block;margin-bottom:10px}.err{color:#c8102e}
+nav{position:fixed;inset:0 auto 0 0;width:230px;background:#000;overflow:auto;padding:12px 0;transform:translateX(-100%);transition:transform .2s;z-index:2}
+nav button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:0;padding:9px 20px}nav .on{background:#c8102e}
+.open nav{transform:none}main{padding:20px;transition:margin .2s}.open main{margin-left:230px}
+header,.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.bar input{max-width:260px}.bar select{width:auto}
+.scroll{overflow-x:auto;background:#fff}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid #ddd;white-space:nowrap}th{border-bottom:2px solid #000;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.cards div{background:#fff;border-left:4px solid #c8102e;padding:14px}.cards b{display:block;font-size:24px}
+.profile-card{display:flex;justify-content:flex-end;margin-bottom:10px}.profile-card div{background:#fff;border-right:4px solid #c8102e;padding:10px 14px;text-align:right}.profile-card strong,.profile-card a{display:block}.profile-card a{color:#c8102e;text-decoration:none}
+.chart{display:flex;gap:12px;background:#fff;padding:14px}.chart>div{flex:1;text-align:center;font-size:12px}.chart section{height:150px;display:flex;align-items:flex-end;justify-content:center;gap:4px}.chart i{width:16px;background:#c8102e}.chart i+i{background:#000}
+.overlay{position:fixed;inset:0;background:#0008;display:grid;place-items:center;z-index:3;padding:12px}.modal,.login{background:#fff;padding:22px;width:min(460px,100%);max-height:92vh;overflow:auto;border-top:5px solid #c8102e}
+.login{margin:12vh auto}
+@media(max-width:800px){.open main{margin-left:0}.open .shade{position:fixed;inset:0;background:#0008;z-index:1}}
+@media print{nav,.bar,header button,td button{display:none}.open main{margin:0}}
